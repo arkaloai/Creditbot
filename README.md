@@ -1,2 +1,2 @@
-# Creditbot
-Plataforma de Machine Learning diseñada para predecir el riesgo crediticio de clientes en proyectos de instalación de dispositivos de seguridad (Fire, Intrusion, Access, Video).
+* [Prototipo](https://creditbotml-bdm6fg6j.manus.space/)
+* [Presentación](https://692a761e5e97e0f7a583da03--cozy-scone-6b88fb.netlify.app/)
